@@ -1,0 +1,21 @@
+.abertura{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4vh;padding:20px;background:#1b2412;color:#efffd9;text-align:center;transition:transform 2s cubic-bezier(.6,0,.3,1);isolation:isolate}
+.abertura[hidden]{display:none}
+.abertura.saindo{transform:translateY(-175%);pointer-events:none}
+.abertura::after{content:"";position:absolute;left:0;right:0;top:100%;height:75vh;background:linear-gradient(#1b2412,#4f6232 25%,var(--bg) 65%,transparent)}
+.abertura h1{margin:0;font-style:normal;}
+.ab-png{width:min(260px,55vw,34vh);aspect-ratio:1;flex:none;position:relative;isolation:isolate}
+.ab-png::before{content:"";position:absolute;inset:-45%;z-index:-1;background:radial-gradient(closest-side,rgba(79,98,50,.75),rgba(79,98,50,.4) 55%,transparent)}
+.ab-png>*{display:grid;place-items:center;width:100%;height:100%;object-fit:contain;animation:ab-gira 18s linear infinite}
+.ab-png>div{color:#b9d18b}
+@keyframes ab-gira{to{transform:rotate(360deg)}}
+.abertura p{margin:0}
+.ab-areas{color:#b9d18b;font:500 clamp(.7rem,2.6vw,1rem) Orbitron,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+.ab-areas i{font-style:normal;margin:0 .6em;color:inherit}
+.ab-scroll{min-height:3em;color:#b9d18b;font:500 .8rem/1.4 Orbitron,sans-serif;letter-spacing:.3em;opacity:0;animation:ab-surge 1.2s ease 5s forwards}
+.ab-scroll span{display:inline-block;font-size:1.4rem}
+@keyframes ab-surge{to{opacity:1}}
+.ab-ceu{position:absolute;inset:0;overflow:hidden;z-index:-1;pointer-events:none;color:#b9d18b}
+.ab-ceu i{position:absolute;font-style:normal;opacity:0;text-shadow:0 0 8px currentColor,0 0 16px currentColor;animation:ab-pisca var(--t) ease-in-out var(--d) infinite}
+@keyframes ab-pisca{0%,100%{opacity:0;transform:scale(.7)}50%{opacity:1;transform:scale(1.2)}}
+.abertura h1{font-family:Cinzel,"Old English Text MT",Georgia,serif;font-weight:900;font-size:clamp(1.9rem,8vw,4.4rem);letter-spacing:.06em;line-height:1.05;text-shadow:none;color:transparent;background:linear-gradient(110deg,#f4efc4 30%,#f7e59a 44%,#fffbe0 50%,#f7e59a 56%,#f4efc4 70%) 100% 0/300% 100%;-webkit-background-clip:text;background-clip:text;padding:0 .2em;animation:ab-ouro 8s ease-in-out infinite}
+@keyframes ab-ouro{0%{background-position:100% 0;filter:drop-shadow(0 0 4px rgba(247,229,154,.2))}50%{filter:drop-shadow(0 0 14px rgba(247,229,154,.55))}90%,100%{background-position:0 0;filter:drop-shadow(0 0 4px rgba(247,229,154,.2))}}

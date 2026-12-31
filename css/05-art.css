@@ -1,0 +1,28 @@
+#pagina-art{display:none}
+body.vista-art main #pagina-art{display:block}
+.banner{min-height:240px}
+.box.faixa{padding:0}
+.faixa .banner{border:0}
+.linha{position:fixed;left:0;right:0;z-index:4;display:flex;justify-content:space-evenly;pointer-events:none;color:var(--gold);font-size:clamp(3rem,9.5vw,7rem);line-height:1;text-shadow:0 0 14px currentColor}
+.linha span{display:inline-block}
+.cats{display:grid;gap:14px}
+.cats button{min-height:70px}
+.cats button[aria-pressed="true"]{background:var(--leaf)}
+.box.galeria{padding:0}
+.gal-in{position:relative;overflow:hidden;display:grid;grid-template-columns:1fr 200px;min-height:460px;background:#1b2412;color:#efffd9}
+.palco{display:flex;flex-direction:column;justify-content:space-between;gap:20px;padding:24px;text-align:center}
+.palco h2{color:#e0bb4c;margin:auto 0}
+.itens{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.itens[hidden]{display:none}
+.itens .ph{min-height:0;aspect-ratio:1;padding:4px;font-size:.95rem;text-align:center;color:#efffd9;background:#465a2b}
+.paginas{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:auto}
+.paginas button{min-width:40px;padding:4px;color:#b9d18b}
+.paginas button[aria-current="page"]{background:#e0bb4c;color:#1b2412}
+.gal-in aside{border-left:1px solid #4f6232;padding:20px 16px}
+.gal-in aside h3{color:#e0bb4c;border-bottom:1px solid #4f6232;padding-bottom:8px;margin:0 0 10px;font-size:1rem}
+.gal-in aside h3~h3{margin-top:22px}
+.tg{display:flex;align-items:flex-start;width:100%;text-align:center;font-size:.92rem;color:#b9d18b;border-color:transparent;padding:5px 10px;margin-bottom:4px}
+.tg::before{content:"\2726";display:inline-block;margin-right:8px;color:#e0bb4c;text-shadow:0 0 8px currentColor;animation:pulso 3s ease-in-out infinite}
+.tg[aria-pressed="true"]{color:#e0bb4c;border-color:#b8901f;background:#283319}
+.gal-in .tec{color:#b9d18b;opacity:.6}
+@media (max-width:640px){.gal-in{grid-template-columns:1fr}.gal-in aside{border-left:0;border-top:1px solid #4f6232}.itens{gap:6px}}

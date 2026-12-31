@@ -1,0 +1,22 @@
+.contatos{display:grid;grid-template-columns:3fr 2fr;gap:24px}
+.ph.vazio{background:none;border:0}
+.logo-c{min-height:120px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.card{display:flex;align-items:center;gap:10px;min-width:0;padding:10px;text-decoration:none}
+.card:hover{border-color:#e0bb4c;box-shadow:0 0 14px rgba(224,187,76,.6)}
+.card b{display:block;font:800 .72rem Orbitron,sans-serif;letter-spacing:.14em;color:#e0bb4c}
+.card small{display:block;font-size:.9rem;overflow-wrap:anywhere}
+.icone{flex:none;width:36px;font-size:.55rem;text-align:center}
+.fila{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin:24px 0 8px;padding:18px;background:#1b2412;color:#b9d18b}
+.fila>div{flex:1;min-width:200px}
+.fila h3{margin:0;font-size:.95rem;letter-spacing:.14em;color:#e0bb4c}
+.fila p{margin:4px 0 0}
+.fila a{padding:8px 16px;text-decoration:none;font:800 .72rem Orbitron,sans-serif;letter-spacing:.14em}
+.fila a:hover{background:#e0bb4c;color:#1b2412}
+@media (max-width:640px){.contatos,.cards{grid-template-columns:1fr}}
+.logo-c{width:200px;max-width:100%;justify-items:start}
+.contatos .cw-orn{margin:28px 0 18px}
+.chamada{margin:10px 0;color:#b9d18b;font:800 1rem Orbitron,sans-serif;letter-spacing:.16em;}
+.card{background:#b9d18b;border:2px solid #1b2412;color:#1b2412;border-radius:16px 0 0 16px}
+.card b,.card small{color:#1b2412}
+.fila a{background:#b9d18b;border:2px solid #b9d18b;color:#1b2412;border-radius:16px 0 0 16px}

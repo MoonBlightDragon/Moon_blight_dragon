@@ -1,0 +1,5 @@
+#pagina-prices{display:none}
+body.vista-prices main #pagina-prices{display:block}
+.luz{color:#ffd85c;font-weight:700;text-shadow:0 0 6px currentColor,0 0 16px currentColor}
+.luz.verde{color:#5dffb4}
+.luz:hover{color:#fff}

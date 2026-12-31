@@ -1,0 +1,13 @@
+Como editar (nao precisa rodar nada: salve e atualize o navegador)
+
+index.html            pagina inicial
+paginas\NOME\         art, characters, prices, tos
+elementos\            menu, rodape, aviso, zoom: valem para todas as paginas
+                      controles-ocultos: copia oculta dos botoes de musica/idioma do inicio
+css\                  estilos
+js\comum\ e js\paginas\  scripts
+
+Personagens novos: paginas\characters\characters.html, dentro de <template id="fichas">.
+Imagens e musicas: coloque na pasta principal. No HTML de paginas\ use ../../arquivo.png; nas fichas pode usar so o nome.
+Cores: css\tema-raiva.css e css\tema-rosa.css sao as copias recoloridas do easter egg.
+Se mudar o CSS, essas copias nao mudam sozinhas.

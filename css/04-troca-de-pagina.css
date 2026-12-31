@@ -1,0 +1,7 @@
+/* páginas art e characters: só o menu e o conteúdo delas */
+body.vista-sub header,body.vista-sub main>:not(nav){display:none}
+body.vista-sub nav.box{margin-top:0}
+#pagina-characters{display:none}
+body.vista-characters main #pagina-characters{display:block}
+.band.so{margin-bottom:-28px}
+.band.so .trail{font-size:clamp(3.5rem,9vw,6rem)}

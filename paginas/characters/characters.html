@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en" data-raiz="../../" data-pagina="characters">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Overgrown - characters</title>
+<meta name="claude:search" content="A website template with an overgrown garden theme in moss green, light green, pale yellow and gold. It has image and text placeholders, navigation for art, characters, prices and tos, and expandable FAQs, projects and stats.">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@900&family=Orbitron:wght@500;800&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../css/01-base.css">
+<link rel="stylesheet" href="../../css/02-efeitos.css">
+<link rel="stylesheet" href="../../css/03-toast.css">
+<link rel="stylesheet" href="../../css/04-troca-de-pagina.css">
+<link rel="stylesheet" href="../../css/05-art.css">
+<link rel="stylesheet" href="../../css/06-characters.css">
+<link rel="stylesheet" href="../../css/07-prices-links.css">
+<link rel="stylesheet" href="../../css/08-tos.css">
+<link rel="stylesheet" href="../../css/09-prices-tabelas.css">
+<link rel="stylesheet" href="../../css/10-abertura.css">
+<link rel="stylesheet" href="../../css/11-cabecalho-paineis-rodape.css">
+<link rel="stylesheet" href="../../css/12-musica-config.css">
+<link rel="stylesheet" href="../../css/13-contato.css">
+<link rel="stylesheet" href="../../css/14-cantos.css">
+<link rel="stylesheet" href="../../css/15-easter-egg.css">
+<link rel="stylesheet" href="../../css/16-detalhes.css">
+</head>
+<body class="vista-sub vista-characters">
+<script src="../../js/comum/estado.js"></script>
+<div class="sky" aria-hidden="true"></div>
+<div class="wrap">
+<main>
+<script src="../../elementos/menu.js"></script>
+<div id="pagina-characters">
+<section class="box faixa"><div class="ph banner">(banner here)</div></section>
+<section class="box"><div class="band so"><span class="star" aria-hidden="true">✦</span><div><h1>Characters</h1></div><span class="trail" aria-hidden="true"><b>✦✦✦✦✦✦✦</b></span></div></section>
+<section class="box galeria">
+<div class="gal-in">
+<div class="palco">
+<span class="tec" aria-hidden="true">/// ROSTER.DB // NODE 09 ///</span>
+<div class="elenco"></div>
+<div class="paginas pag-chars" role="group" aria-label="Character pages"></div>
+<span class="tec" aria-hidden="true">>> VINE.DB :: SYNC OK // 00:09 >></span>
+</div>
+<aside>
+<h3>✧ category</h3>
+<button class="tg" aria-pressed="true">All</button><button class="tg" aria-pressed="false">Furry</button><button class="tg" aria-pressed="false">Creature</button><button class="tg" aria-pressed="false">Human</button><button class="tg" aria-pressed="false">Robot/Cyborg</button><button class="tg" aria-pressed="false">Halfling</button><button class="tg" aria-pressed="false">Dragons</button>
+<h3>✧ from</h3>
+<button class="tg" aria-pressed="false">Blind Love</button><button class="tg" aria-pressed="false">Tender Vile</button><button class="tg" aria-pressed="false">Moon Path</button><button class="tg" aria-pressed="false">Hells Lullaby</button><button class="tg" aria-pressed="false">Sorrows of the Ocean</button><button class="tg" aria-pressed="false">My Fungus Girlfriend</button><button class="tg" aria-pressed="false">Bunbell’s Burger Place</button>
+<span class="tec" aria-hidden="true">/// TAG_SYS v0.3 ///</span>
+</aside>
+</div>
+</section>
+</div>
+</main>
+<script src="../../elementos/controles-ocultos.js"></script>
+<script src="../../elementos/rodape.js"></script>
+</div>
+<script src="../../elementos/aviso-toast.js"></script>
+<dialog id="char-window" aria-labelledby="cw-nome">
+<div class="cw">
+<div class="barra"><span class="tec" aria-hidden="true">/// character_window // open ///</span><button type="button" class="cw-x" aria-label="Close">×</button></div>
+<span class="tec" aria-hidden="true">/// CHARACTER_WINDOW // NODE 16 ///</span>
+<div class="cw-topo"><div class="cw-bola">(img here)</div><h2 id="cw-nome"></h2></div>
+<div class="cw-orn" aria-hidden="true"><i></i><b style="opacity:.3">✦</b><b style="opacity:.6;animation-delay:.15s">✦</b><b style="animation-delay:.3s">✦</b><span class="star">✦</span><b style="animation-delay:.3s">✦</b><b style="opacity:.6;animation-delay:.15s">✦</b><b style="opacity:.3">✦</b><i></i></div>
+<div class="cw-corpo">
+<button type="button" class="cw-img">(img here)<br>click to enlarge</button>
+<div>
+<p><span class="cw-rotulo">age</span> <span class="cw-idade">text</span></p>
+<p class="cw-tags"></p>
+<p class="cw-rotulo">backstory</p>
+<p class="cw-historia">Text placeholder. Text text text text text text text text text text.</p>
+<span class="tec cw-log" aria-hidden="true">>> VINE.DB :: RECORD OPEN // 100% >></span>
+</div>
+</div>
+<div class="cw-orn" aria-hidden="true"><i></i><span class="star">✦</span><i></i></div>
+<div class="cw-gal">
+<button type="button">(img here) 1</button><button type="button">(img here) 2</button><button type="button">(img here) 3</button><button type="button">(img here) 4</button>
+</div>
+</div>
+</dialog>
+<script src="../../elementos/zoom.js"></script>
+<!-- ============ FICHAS DOS PERSONAGENS ============
+Novo personagem: copie um bloco inteiro, de <article até </article>,
+cole antes de </template> e troque os textos.
+data-icone = círculo | data-imagem = imagem grande
+data-galeria = até 4 arquivos separados por vírgula: "a.png,b.png"
+Círculo, janela, filtros e páginas são criados sozinhos.
+==================================================== -->
+<template id="fichas">
+<article data-nome="Cristal Breaker" data-tipo="Creature" data-origem="Blind Love" data-idade="28"
+  data-icone="" data-imagem="" data-galeria="">
+  <p class="en">Cristal is a gender fluid unicorn. She sacrificed her horn in order to get power</p>
+  <p class="pt">Cristal é uma unicórnio de gênero fluido. Ela sacrificou o próprio chifre para conseguir poder</p>
+</article>
+
+<article data-nome="Caramel" data-tipo="Creature" data-origem="Tender Vile" data-idade="23"
+  data-icone="" data-imagem="" data-galeria="">
+  <p class="en">Caramel is an dwarf unicorn, she fell in love with mirty at a very young age, now theyre married</p>
+  <p class="pt">Caramel é uma unicornio anã, ela se apaixou por Mirty quando ainda era jovem, agora eles são um casal</p>
+</article>
+
+<article data-nome="Firstar" data-tipo="Creature" data-origem="Moon Path" data-idade=""
+  data-icone="" data-imagem="" data-galeria="">
+  <p class="en">Firstar is the clan founder of Moon Path clan!</p>
+  <p class="pt">Firstar é a lider e funddadora do clã Caminho da lua</p>
+</article>
+
+<article data-nome="Damon" data-tipo="Creature" data-origem="Hells Lullaby" data-idade="???"
+  data-icone="" data-imagem="" data-galeria="">
+  <p class="en">Born, from the mud, from the blood, from the hate, to bring peace.</p>
+  <p class="pt">Nascido, da lama, do sangue, do odio, par trazer paz.</p>
+</article>
+
+<article data-nome="Cindder" data-tipo="Halfling" data-origem="Sorrows of the Ocean" data-idade="???"
+  data-icone="" data-imagem="" data-galeria="">
+  <p class="en">A serpent, ancient, beholder of the ancient flame</p>
+  <p class="pt">Uma serpente, anciente, portadora de uma chama ancestral</p>
+</article>
+
+<article data-nome="Wisteria" data-tipo="Human" data-origem="My Fungus Girlfriend" data-idade=""
+  data-icone="" data-imagem="" data-galeria="">
+  <p class="en"></p>
+  <p class="pt"></p>
+</article>
+
+<article data-nome="Bunbell" data-tipo="Robot/Cyborg" data-origem="Bunbell’s Burger Place" data-idade=""
+  data-icone="" data-imagem="" data-galeria="">
+  <p class="en"></p>
+  <p class="pt"></p>
+</article>
+
+<article data-nome="Mirty" data-tipo="Creature" data-origem="Tender Vile" data-idade=""
+  data-icone="" data-imagem="" data-galeria="">
+  <p class="en"></p>
+  <p class="pt"></p>
+</article>
+
+<article data-nome="character 9" data-tipo="Human" data-origem="Moon Path" data-idade=""
+  data-icone="" data-imagem="" data-galeria="">
+  <p class="en"></p>
+  <p class="pt"></p>
+</article>
+
+<article data-nome="Damasko" data-tipo="Halfling" data-origem="Hells Lullaby" data-idade=""
+  data-icone="" data-imagem="" data-galeria="">
+  <p class="en"></p>
+  <p class="pt"></p>
+</article>
+
+<article data-nome="Lunara" data-tipo="Halfling" data-origem="Sorrows of the Ocean" data-idade=""
+  data-icone="" data-imagem="" data-galeria="">
+  <p class="en"></p>
+  <p class="pt"></p>
+</article>
+
+<article data-nome="Aelia" data-tipo="Creature" data-origem="My Fungus Girlfriend" data-idade=""
+  data-icone="" data-imagem="" data-galeria="">
+  <p class="en"></p>
+  <p class="pt"></p>
+</article>
+
+<article data-nome="Dani" data-tipo="Robot/Cyborg" data-origem="Bunbell’s Burger Place" data-idade=""
+  data-icone="" data-imagem="" data-galeria="">
+  <p class="en"></p>
+  <p class="pt"></p>
+</article>
+
+<article data-nome="Dazzle Flash" data-tipo="Creature" data-origem="Blind Love" data-idade=""
+  data-icone="" data-imagem="" data-galeria="">
+  <p class="en"></p>
+  <p class="pt"></p>
+</article>
+
+<article data-nome="character 15" data-tipo="Human" data-origem="Moon Path" data-idade=""
+  data-icone="" data-imagem="" data-galeria="">
+  <p class="en"></p>
+  <p class="pt"></p>
+</article>
+
+<article data-nome="Angel" data-tipo="Creature" data-origem="Hells Lullaby" data-idade="37"
+  data-icone="" data-imagem="" data-galeria="">
+  <p class="en">Angel was born from a eagle avian, to many, a miracle, but, hes actualy born from a cheating, since hes real father is a lion, not an avian.</p>
+  <p class="pt">Angel nasceu de uma avian aguia, para muitos, um milagre, mas é na verddade o fruto de uma traição, com seu pai sendo um leão.</p>
+</article>
+
+<article data-nome="Visco" data-tipo="Creature" data-origem="Sorrows of the Ocean" data-idade=""
+  data-icone="" data-imagem="" data-galeria="">
+  <p class="en"></p>
+  <p class="pt"></p>
+</article>
+
+<article data-nome="Liver" data-tipo="Creature" data-origem="My Fungus Girlfriend" data-idade=""
+  data-icone="" data-imagem="" data-galeria="">
+  <p class="en"></p>
+  <p class="pt"></p>
+</article>
+
+<article data-nome="Wolf" data-tipo="Robot/Cyborg" data-origem="Bunbell’s Burger Place" data-idade=""
+  data-icone="" data-imagem="" data-galeria="">
+  <p class="en"></p>
+  <p class="pt"></p>
+</article>
+
+<article data-nome="Ghost Bloomer" data-tipo="Creature" data-origem="Blind Love" data-idade=""
+  data-icone="" data-imagem="" data-galeria="">
+  <p class="en"></p>
+  <p class="pt"></p>
+</article>
+<article data-nome="Teste d'Água" data-tipo="Fada" data-origem="Moon Path"><p class="en">it's ok</p></article></template>
+<script src="../../js/comum/enfeites.js"></script>
+<script src="../../js/comum/menu.js"></script>
+<script src="../../js/comum/ceu.js"></script>
+<script src="../../js/comum/zoom.js"></script>
+<script src="../../js/paginas/characters.js"></script>
+<script src="../../js/comum/musica-e-idioma.js"></script>
+<script src="../../js/comum/cantos.js"></script>
+<script src="../../js/comum/easter-egg-avisos.js"></script>
+<script src="../../js/comum/easter-egg-modo.js"></script>
+<script src="../../js/comum/xadrez.js"></script>
+<script src="../../js/comum/retomar.js"></script>
+</body>
+</html>
