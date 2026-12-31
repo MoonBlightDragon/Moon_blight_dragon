@@ -39,6 +39,9 @@ const deslizar=el=>{
 const transicao=(nav,antes,sub)=>{
   const art=!!sub;
   const r=nav.getBoundingClientRect();
+  /* esconde a barra de rolagem até o conteúdo começar a aparecer */
+  const raiz=document.documentElement;raiz.style.overflow='hidden';
+  setTimeout(()=>raiz.style.overflow='',art?4250:5150);
   document.querySelectorAll(art?'nav,#pagina-'+sub+',footer,.wrap>.xadrez':'nav,.wrap>.xadrez,header,footer,main>:not(nav):not([id^="pagina-"])').forEach(el=>
     el.animate([{opacity:0},{opacity:1}],{duration:800,delay:art?4250:5150,fill:'backwards'}));
   document.querySelectorAll('.linha').forEach(l=>l.remove());
