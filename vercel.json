@@ -1,0 +1,45 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/paginas/art/art",
+      "destination": "/art",
+      "permanent": false
+    },
+    {
+      "source": "/paginas/characters/characters",
+      "destination": "/characters",
+      "permanent": false
+    },
+    {
+      "source": "/paginas/prices/prices",
+      "destination": "/prices",
+      "permanent": false
+    },
+    {
+      "source": "/paginas/tos/tos",
+      "destination": "/tos",
+      "permanent": false
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/art",
+      "destination": "/paginas/art/art"
+    },
+    {
+      "source": "/characters",
+      "destination": "/paginas/characters/characters"
+    },
+    {
+      "source": "/prices",
+      "destination": "/paginas/prices/prices"
+    },
+    {
+      "source": "/tos",
+      "destination": "/paginas/tos/tos"
+    }
+  ]
+}
