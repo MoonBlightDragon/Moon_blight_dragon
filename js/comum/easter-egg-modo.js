@@ -31,7 +31,7 @@ addEventListener('raiva',()=>{
   const acordar=()=>despertar();
   const tecla=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();despertar();}};
   const toque=e=>{
-    if(e.target.closest('.erro,.mini-cor,.despertar,.subir,nav,dialog,.toast')||!chave.getClientRects().length)return;
+    if(e.target.closest('.aba,.erro,.mini-cor,.despertar,.subir,nav,dialog,.toast')||!chave.getClientRects().length)return;
     const r=chave.getBoundingClientRect();
     if(e.clientX>=r.left&&e.clientX<=r.right&&e.clientY>=r.top&&e.clientY<=r.bottom){e.preventDefault();e.stopPropagation();acordar();}
   };

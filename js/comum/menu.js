@@ -17,6 +17,10 @@ addEventListener('click',e=>{
   const a=e.target.closest('a[href]');
   if(!a||e.defaultPrevented||a.target==='_blank'||e.ctrlKey||e.metaKey||e.shiftKey)return;
   guarda.gravar('chegada',{menu:document.querySelector('nav').getBoundingClientRect().top,de:PAGINA});
+  /* links do próprio site trocam a página sem recarregar, para a música não parar */
+  const u=new URL(a.href),raizSite=new URL(RAIZ||'./',location.href).href;
+  if(!u.href.startsWith(raizSite)||(u.pathname===location.pathname&&u.hash))return;
+  e.preventDefault();avisar('ir',{url:u.href});
 });
 let rolagem,quadro;
 /* rolagem lenta: começa devagar, ganha ritmo e freia no fim */
@@ -42,6 +46,8 @@ const transicao=(nav,antes,sub)=>{
   /* esconde a barra de rolagem até o conteúdo começar a aparecer */
   const raiz=document.documentElement;raiz.style.overflow='hidden';
   setTimeout(()=>raiz.style.overflow='',art?4250:5150);
+  avisar('ocultar',{motivo:'carregando',sim:true});
+  setTimeout(()=>avisar('ocultar',{motivo:'carregando',sim:false}),art?4250:5150);
   document.querySelectorAll(art?'nav,#pagina-'+sub+',footer,.wrap>.xadrez':'nav,.wrap>.xadrez,header,footer,main>:not(nav):not([id^="pagina-"])').forEach(el=>
     el.animate([{opacity:0},{opacity:1}],{duration:800,delay:art?4250:5150,fill:'backwards'}));
   document.querySelectorAll('.linha').forEach(l=>l.remove());
