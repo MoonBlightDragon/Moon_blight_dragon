@@ -8,7 +8,7 @@ const CHEGADA=guarda.ler('chegada');guarda.gravar('chegada',null);
 /* caminho de um arquivo a partir da pasta principal do site */
 const noSite=c=>/^([a-z]+:|\/)/i.test(c)?c:RAIZ+c;
 /* esta página está sendo mostrada por dentro de outra (a barra lateral fica na de fora) */
-const NO_QUADRO=window.name==='mbd-quadro'&&parent!==window;
+const NO_QUADRO=parent!==window&&(window.name==='mbd-quadro'||(()=>{try{return frameElement?.className==='quadro';}catch{return false;}})());
 /* recado para a barra lateral */
 const avisar=(mbd,dados)=>(NO_QUADRO?parent:window).postMessage({mbd,...dados},'*');
 ['pausar-musica','musicas-normais','musica-animada','musicas-secretas'].forEach(n=>addEventListener(n,()=>avisar('musica',{nome:n})));

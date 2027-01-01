@@ -43,6 +43,10 @@ const carregar=(i,tocar)=>{
 };
 const trocarLista=(m,tocar)=>{modo=m;carregar(0,tocar);};
 const estado=()=>{$('[data-a=play]').textContent=audio.paused?'▶':'❚❚';aba.classList.toggle('tocando',!audio.paused);};
+/* nunca duas músicas ao mesmo tempo: quem começa a tocar pausa os outros players (inclusive em outra aba) */
+const canal='BroadcastChannel' in window?new BroadcastChannel('mbd-som'):null;
+canal?.addEventListener('message',()=>audio.pause());
+audio.addEventListener('play',()=>canal?.postMessage('tocando'));
 audio.addEventListener('play',estado);audio.addEventListener('pause',estado);
 audio.addEventListener('ended',()=>carregar(atual+(repetir?0:1),true));
 const tempo=s=>isFinite(s)?`${Math.floor(s/60)}:${String(Math.floor(s%60)).padStart(2,'0')}`:'0:00';
@@ -117,7 +121,8 @@ const mostrarPagina=url=>{
 };
 history.replaceState({url:location.href},'');
 /* no file:// o navegador não deixa mudar o endereço, mas o botão voltar funciona igual */
-const anotar=url=>{try{history.pushState({url},'',url);}catch{history.pushState({url},'');}};
+const anotar=url=>history.pushState({url},'');
+const endereco=url=>{try{history.replaceState({url},'',url);}catch{history.replaceState({url},'');}};
 addEventListener('popstate',e=>{if(quadro&&e.state?.url)mostrarPagina(e.state.url);});
 
 addEventListener('message',e=>{
@@ -127,7 +132,7 @@ addEventListener('message',e=>{
   else if(m.mbd==='gesto')gesto();
   else if(m.mbd==='ocultar')ocultar(m.motivo,m.sim);
   else if(m.mbd==='tema'){aba.classList.remove('raiva','rosa');if(m.tema)aba.classList.add(m.tema);}
-  else if(m.mbd==='titulo')document.title=m.titulo;
+  else if(m.mbd==='chegou'&&e.source!==window){document.title=m.titulo;atualUrl=m.url;endereco(m.url);}
   else if(m.mbd==='musica'){
     if(m.nome==='pausar-musica')audio.pause();
     else if(m.nome==='musicas-normais')trocarLista('normal',true);
@@ -136,4 +141,4 @@ addEventListener('message',e=>{
   }
 });
 })();
-if(NO_QUADRO)avisar('titulo',{titulo:document.title});
+if(NO_QUADRO)avisar('chegou',{titulo:document.title,url:location.href});
